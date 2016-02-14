@@ -4,7 +4,7 @@ Want to install?
 
 Here's the steps:
 
-1) Download the Source Mod at:
+1) Download the Source Mod at: http://www.mediafire.com/download/p5567z733j4rd5f/srcprisonengine.zip
 
 2) Have Steam installed
 
